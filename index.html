@@ -6,121 +6,125 @@
   <title>椅子フォトグラム</title>
 
   <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 </head>
 <body>
-  <header>
-    <div class = "senter">
-    <h1>椅子フォト</h1>
-    </div>
-  </header>
+  <div id ="app">
 
-  <main>
-    <section id="about">
+    <header>
       <div class = "senter">
-      <h2>諸行無常</h2>
-      <p>すべてのものは絶えず変化していく</p>
+        <h1>椅子フォト</h1>
+        {{message}}
       </div>
-      <div class="photo-grid">
-        <figure class="photo-card">
+    </header>
+    
+    <main>
+      <section id="about">
+        <div class = "senter">
+          <h2>諸行無常</h2>
+          <p>すべてのものは絶えず変化していく</p>
+        </div>
+        <div class="photo-grid">
+          <figure class="photo-card">
             <img src="images/IMG_7378.JPEG" alt="木と月">
-          <figcaption>
-            <span>木と月</span>
-          </figcaption>
-        </figure>
-       
-        <figure class="photo-card">
+            <figcaption>
+              <span>木と月</span>
+            </figcaption>
+          </figure>
+          
+          <figure class="photo-card">
             <img src="images/IMG_7740.JPEG" alt="俯いた花">
-          <figcaption>
-            <span>俯いた花</span>
-          </figcaption>
-        </figure>
-        
-        <figure class="photo-card">
+            <figcaption>
+              <span>俯いた花</span>
+            </figcaption>
+          </figure>
+          
+          <figure class="photo-card">
             <img src="images/IMG_7754.JPEG" alt="家と三日月">
-          <figcaption>
-            <span>家と三日月</span>
-          </figcaption>
-        </figure>
+            <figcaption>
+              <span>家と三日月</span>
+            </figcaption>
+          </figure>
         
-        <figure class="photo-card">
+          <figure class="photo-card">
             <img src="images/IMG_7745.JPEG" alt="山と三日月">
-          <figcaption>
-                <span>山と三日月</span>
-          </figcaption>
-        </figure>
-       
-        <figure class="photo-card">
+            <figcaption>
+              <span>山と三日月</span>
+            </figcaption>
+          </figure>
+          
+          <figure class="photo-card">
             <img src="images/IMG_7739.JPEG" alt="カーブミラー">
-          <figcaption>
-            <span>鏡</span>
-          </figcaption>
-        </figure> 
-       
-        <figure class="photo-card">
+            <figcaption>
+              <span>鏡</span>
+            </figcaption>
+          </figure> 
+          
+          <figure class="photo-card">
             <img src="images/IMG_7750.JPEG" alt="電柱と月">
-          <figcaption>
-            <span>電柱と月</span>
+            <figcaption>
+              <span>電柱と月</span>
           </figcaption>
         </figure>       
-       
+        
         <figure class="photo-card">
-            <img src="images/IMG_7741.JPEG" alt="水たまり">
+          <img src="images/IMG_7741.JPEG" alt="水たまり">
           <figcaption>
             <span>水たまり</span>
           </figcaption>
         </figure>
-       
+        
         <figure class="photo-card">
-            <img src="images/IMG_7748.JPEG" alt="街灯">
+          <img src="images/IMG_7748.JPEG" alt="街灯">
           <figcaption>
             <span>街灯</span>
           </figcaption>
         </figure>
-       
+        
         <figure class="photo-card">
-            <img src="images/IMG_7749.JPEG" alt="標識">
+          <img src="images/IMG_7749.JPEG" alt="標識">
           <figcaption>
             <span>標識</span>
           </figcaption>
         </figure>
-       
+        
         <figure class="photo-card">
-            <img src="images/IMG_7747.JPEG" alt="マンションと街灯">
+          <img src="images/IMG_7747.JPEG" alt="マンションと街灯">
           <figcaption>
             <span>マンションと街灯</span>
           </figcaption>
         </figure>
-       
+        
         <figure class="photo-card">
-            <img src="images/IMG_7743.JPEG" alt="東京タワー">
+          <img src="images/IMG_7743.JPEG" alt="東京タワー">
           <figcaption>
             <span>東京タワー</span>
           </figcaption>
         </figure>
-       
+        
         <figure class="photo-card">
-            <img src="images/IMG_7746.JPEG" alt="山の街灯">
+          <img src="images/IMG_7746.JPEG" alt="山の街灯">
           <figcaption>
             <span>山の灯り</span>
           </figcaption>
         </figure>
-       
+        
         <figure class="photo-card">
-            <img src="images/IMG_7753.JPEG" alt="海">
+          <img src="images/IMG_7753.JPEG" alt="海">
           <figcaption>
             <span>海嫌いな人の海</span>
           </figcaption>
         </figure>
-       
+        
         <figure class="photo-card">
-            <img src="images/IMG_7738.JPEG" alt="高速道路と雲">
+          <img src="images/IMG_7738.JPEG" alt="高速道路と雲">
           <figcaption>
             <span>見上げてみました</span>
           </figcaption>
         </figure>
-       
+        
         <figure class="photo-card">
-            <img src="images/IMG_7755.JPEG" alt="風向計と緑">
+          <img src="images/IMG_7755.JPEG" alt="風向計と緑">
           <figcaption>
             <span>眩しかった</span>
           </figcaption>
@@ -128,11 +132,23 @@
       </div>
     </section>
   </main>
-
+  
   <footer>
-<div class = "senter">
-    <p><small>&copy; 2026 椅子フォトグラム</small></p>
-  </div>
+    <div class = "senter">
+      <p><small>&copy; 2026 椅子フォトグラム</small></p>
+    </div>
   </footer>
+</div>
+<script>
+  const { createApp } = Vue
+
+  createApp({
+    data() {
+      return {
+        message: 'Hello Vue!'
+      }
+    }
+  }).mount('#app')
+</script>
 </body>
 </html>
