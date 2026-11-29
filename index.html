@@ -27,7 +27,7 @@
           <p>すべてのものは絶えず変化していく</p>
         </div>
         <div class="photo-grid">
-          <figure v-for="image in images" calass="photo-card"></figure>
+          <figure v-for="image in images" calass="photo-card">
           <img :sre="image.src" :alt="image.alt">
           <figcapton>
             <span>{{ image.caption }}</span>
