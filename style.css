@@ -1,13 +1,14 @@
 body{
    margin: 0;
-   background-color :#F2F7F8 ;
-   color:#304D59 ;
+   background-color :#20282B ;
+   color:#E8E2D5 ;
+
 }
 .senter{
    text-align: center;
     }
     header {
-    background-color :#547783 ;
+    background-color :#17232C ;
     padding: 40px;
 } 
 main {
