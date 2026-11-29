@@ -1,20 +1,20 @@
 body{
    margin: 0;
-   background-color :#949fc5 ;
+   background-color :#B8D3D8 ;
    color:#304D59 ;
 }
 .senter{
    text-align: center;
     }
     header {
-    background-color :#6a6ea9 ;
+    background-color :#547783 ;
     padding: 40px;
 } 
 main {
    padding : 60px;
 }
    header h1 {
-     color :#c6c5d8;
+     color :#F2F7F8;
 }
 img {
    width: 400px;
