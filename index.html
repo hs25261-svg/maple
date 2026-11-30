@@ -27,8 +27,8 @@
           <p>すべてのものは絶えず変化していく</p>
         </div>
         <div class="photo-grid">
-          <figure v-for="image in images" class="photo-card">
-          <img :src="image.src" :alt="image.alt" @click="openImage">
+          <figure v-for="(image, index) in images" class="photo-card">
+          <img :src="image.src" :alt="image.alt" @click="openImage(index)">
           <figcaption>
             <span>{{ image.caption }}</span>
           </figcapton>
@@ -85,7 +85,8 @@
         }
       },
       methods: {
-        openImage () {
+        openImage (event) {
+          this.indexOfImage = event
           this.isModalOpen = true
         },
       },
