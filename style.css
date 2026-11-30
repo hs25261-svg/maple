@@ -53,3 +53,6 @@ img {
 .photo-card{
     margin: 0;
 }
+.modal-overlay{
+    background-color: blue;
+}
