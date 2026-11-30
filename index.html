@@ -42,7 +42,7 @@
         <p><small>&copy; 2026 椅子フォトグラム</small></p>
       </div>
     </footer>
-    <div class="modal-overlay">
+    <div v-if="isModalOpen" class="modal-overlay">
       <div class="modal-content">
         <img :src="images[indexOfImage].src" :alt="images[indexOfImage].alt">
         
@@ -86,7 +86,7 @@
       },
       methods: {
         openImage () {
-        alert()
+          this.isModalOpen = true
         },
       },
     }).mount('#app')
