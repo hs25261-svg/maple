@@ -28,7 +28,7 @@
         </div>
         <div class="photo-grid">
           <figure v-for="image in images" class="photo-card">
-          <img :src="image.src" :alt="image.alt">
+          <img :src="image.src" :alt="image.alt" @click="openImage">
           <figcaption>
             <span>{{ image.caption }}</span>
           </figcapton>
@@ -43,7 +43,10 @@
       </div>
     </footer>
     <div class="modal-overlay">
-     <h5>あむあむあむあむあむ</h5> 
+      <div class="modal-content">
+        <img :src="images[indexOfImage].src" :alt="images[indexOfImage].alt">
+        
+      </div>
     </div>
   </div>
   <script>
@@ -54,7 +57,8 @@
         return {
 
           message: 'Hello panda',
-
+          isModalOpen:false,
+          indexOfImage:0,
           images: [
             {src: "images/IMG_7378.JPEG", alt: "木と月", caption: "木と月"},
             {src: "images/IMG_7740.JPEG", alt: "俯いた花", caption: "俯いた花"},
@@ -79,7 +83,12 @@
             {src: "images/IMG_7799.JPG", alt: "彼岸花", caption: "彼岸花"},
           ],
         }
-      }
+      },
+      methods: {
+        openImage () {
+        alert()
+        },
+      },
     }).mount('#app')
   </script>
 </body>
