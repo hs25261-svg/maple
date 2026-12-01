@@ -59,7 +59,7 @@ img {
     display: flex;
     justify-content: center;
     align-items: center;
-    
+    background:#ffff; 
 }
 .modal-overlay img {
     width: auto;
