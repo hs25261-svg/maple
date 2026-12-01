@@ -62,7 +62,9 @@ img {
     background:#344650;    
 }
 .modal-overlay img {
-    width: 100%;
-    height: 100%;
+    width: auto;
+    height: auto;
     object-fit: contain;
+    max-width: 100vw;
+    max-height: 100vh;
 }
