@@ -29,6 +29,7 @@
         <div class="photo-grid">
           <figure v-for="(image, index) in images" class="photo-card">
           <img :src="image.src" :alt="image.alt" @click="openImage(index)">
+
           <figcaption>
             <span>{{ image.caption }}</span>
           </figcapton>
@@ -44,7 +45,7 @@
     </footer>
     <div v-if="isModalOpen" class="modal-overlay">
       <div class="modal-content">
-        <img :src="images[indexOfImage].src" :alt="images[indexOfImage].alt">
+        <img :src="images[indexOfImage].src" :alt="images[indexOfImage].alt" @click="closeImage">
         
       </div>
     </div>
@@ -89,6 +90,10 @@
           this.indexOfImage = event
           this.isModalOpen = true
         },
+        closeImage(){
+          this.isModalOpen = false
+
+        }
       },
     }).mount('#app')
   </script>
