@@ -1,6 +1,8 @@
 body{
    margin: 0;
+   /* 椅子フォトの文字の色 */
    background-color :#E7EBED ;
+   /* 基本文字の色 */
    color:#344650 ;
 
 }
@@ -8,6 +10,7 @@ body{
    text-align: center;
     }
     header {
+        /* ヘッダーの色 */
     background-color :#647F91 ;
     padding: 40px;
 } 
@@ -15,7 +18,8 @@ main {
    padding : 60px;
 }
    header h1 {
-     color :#F2F7F8;
+    /* 多分背景の色 */
+     color :#18181d;
 }
 img {
    width: 400px;
