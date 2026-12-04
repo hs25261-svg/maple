@@ -47,7 +47,17 @@
     </footer>
     <div v-if="isModalOpen" class="modal-overlay">
       <div class="modal-content">
+        <figure>
+          <figcaption>
+            {{}}
+          </figcaption>
+        </figure>
         <img :src="images[indexOfImage].src" :alt="images[indexOfImage].alt" @click="closeImage">
+        <figure>
+          <figcaption>
+            {{images[indexOfImage].caption}}
+          </figcaption>
+        </figure>
         
       </div>
     </div>
