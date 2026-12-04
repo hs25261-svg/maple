@@ -1,5 +1,3 @@
-
-
 @font-face {
    font-family: "KazukiReiwa";
    src: url("fonts/KazukiReiwa_Bold.ttf") format("truetype");
@@ -12,7 +10,7 @@ body{
    /* 基本文字の色 */
    color:#344650 ;
    letter-spacing: 30%;
-   font-family: "KazukiReiwa","Noto Serif JP";
+   font-family: "Noto Serif JP";
 
 }
 .senter{
