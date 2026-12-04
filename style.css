@@ -1,6 +1,5 @@
-@font-face {
-   font-family: "KazukiReiwa";
-   src: url("fonts/KazukiReiwa_Bold.ttf") format("truetype");
+.dashed-two {
+  border-bottom: 2px dashed #333;
 }
 
 body{
