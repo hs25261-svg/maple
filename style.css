@@ -2,8 +2,13 @@
   border-bottom: 2px dashed #333;
 }
 
+html, body {
+    min-height: 100vh;
+    margin: 0;
+}
+
 body{
-   cursor: url("IMG_7853.png"), auto;
+    cursor: url("IMG_7853.png"), auto
    margin: 0;
    /* 背景の色 */
    background-color:#fff9ee;
@@ -12,6 +17,11 @@ body{
    letter-spacing: 30%;
    font-family: "Noto Serif JP";
 }
+
+a, button {
+    cursor: url("IMG_7853.png"), pointer;
+}
+
 .senter{
    text-align: center;
     }
