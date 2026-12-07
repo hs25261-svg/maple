@@ -7,11 +7,8 @@ html, body {
     margin: 0;
 }
 
-body {
-    cursor: url("IMG_7853.png"), auto
-}
-
 body{
+   cursor: url("IMG_7853.png") 0 0, auto;
    margin: 0;
    /* 背景の色 */
    background-color:#fff9ee;
@@ -22,7 +19,7 @@ body{
 }
 
 a, button {
-    cursor: url("IMG_7853.png"), pointer;
+    cursor: url("IMG_7853.png") 0 0, pointer;
 }
 
 .senter{
