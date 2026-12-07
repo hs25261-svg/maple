@@ -30,9 +30,9 @@ main {
      color :#ffff;
 }
 
-img {
+.photo-grid > img {
    width: 400px;
-   border-radius: 0px;
+   border-radius: 8px;
    max-width: 100%;
 }
 
