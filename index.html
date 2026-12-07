@@ -14,11 +14,11 @@
   <div id="app">
 
     <header>
-       <div class="senter">
+      <div class="senter">
         <h1>椅子フォト</h1>
-         <p class="dashed-two">
-           {{message}}
-         </p>
+        <p class="dashed-two">
+          {{message}}
+        </p>
       </div>
     </header>
 
@@ -30,11 +30,11 @@
         </div>
         <div class="photo-grid">
           <figure v-for="(image, index) in images" class="photo-card">
-          <img :src="image.src" :alt="image.alt" @click="openImage(index)">
+            <img :src="image.src" :alt="image.alt" @click="openImage(index)">
 
-          <figcaption>
-            <span>{{ image.caption }}</span>
-          </figcapton>
+            <figcaption>
+              <span>{{ image.caption }}</span>
+              </figcapton>
           </figure>
         </div>
       </section>
@@ -53,7 +53,7 @@
             {{images[indexOfImage].caption}}
           </figcaption>
         </figure>
-        
+
       </div>
     </div>
   </div>
@@ -65,8 +65,8 @@
         return {
 
           message: 'Hello panda',
-          isModalOpen:false,
-          indexOfImage:0,
+          isModalOpen: false,
+          indexOfImage: 0,
           images: [
             {src: "images/IMG_7378.JPEG", alt: "木と月", caption: "木と月"},
             {src: "images/IMG_7740.JPEG", alt: "俯いた花", caption: "俯いた花"},
@@ -100,11 +100,11 @@
         }
       },
       methods: {
-        openImage (event) {
+        openImage(event) {
           this.indexOfImage = event
           this.isModalOpen = true
         },
-        closeImage(){
+        closeImage() {
           this.isModalOpen = false
 
         }
