@@ -7,8 +7,11 @@ html, body {
     margin: 0;
 }
 
-body{
+body {
     cursor: url("IMG_7853.png"), auto
+}
+
+body{
    margin: 0;
    /* 背景の色 */
    background-color:#fff9ee;
