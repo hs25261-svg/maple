@@ -8,7 +8,7 @@ html, body {
 }
 
 body {
-   cursor: url("cursor_32.") 0 0, auto;
+   cursor: url("images/cursor_32.") 0 0, auto;
    margin: 0;
    /* 背景の色 */
    background-color:#fff9ee;
@@ -16,10 +16,6 @@ body {
    color:#344650 ;
    letter-spacing: 30%;
    font-family: "Noto Serif JP";
-}
-
-a, button {
-    cursor: url("images/cursor_32.png") 0 0, pointer;
 }
 
 .senter{
