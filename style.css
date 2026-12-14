@@ -7,9 +7,8 @@ html, body {
     margin: 0;
 }
 
-body{
-    cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='32' height='32'><circle cx='16' cy='16' r='10' fill='red'/></svg>") 16 16, auto;
-   cursor: url("IMG_7853.png") 0 0, auto;
+body {
+   cursor: url("cursor_32.") 0 0, auto;
    margin: 0;
    /* 背景の色 */
    background-color:#fff9ee;
